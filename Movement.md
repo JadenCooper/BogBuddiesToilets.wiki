@@ -7,6 +7,7 @@ The click/tap movement is using the Movement Arrows located in the scene. If the
 ## Free Movement
 The Free movement is used with 2 Joysticks on screen in mobile mode. These are in the canvas under Joysticks parent. Mobile option must be selected in the Player Controller script.
 
+## Other Notes
 ### Camera Rotation
 If the range of motion is not enough on the camera you can adjust the min and max values on the Mouse Look script on the player object
 
