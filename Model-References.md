@@ -16,7 +16,6 @@ Converted Using "https://anyconv.com/max-to-obj-converter/"
 licensed = "https://blog.turbosquid.com/turbosquid-3d-model-license/"
 Converted Using "https://anyconv.com/max-to-obj-converter/"
 
-"book-euclidean-vector-icon-purple-book-icon-efa79395e1a9ee87422a39c3f0f8cb37" (https://www.hiclipart.com/free-transparent-background-png-clipart-iahix)
 "Phormium_OBJ"(https://www.turbosquid.com/3d-models/3d-xfrogplants-new-zealand-flax-phormium-tenax-1737608)
 licensed = "https://blog.turbosquid.com/turbosquid-3d-model-license/"
 Converted Using "https://anyconv.com/max-to-obj-converter/"
@@ -27,3 +26,5 @@ licensed = "https://blog.turbosquid.com/turbosquid-3d-model-license/"
 "Park Bench" ("https://www.turbosquid.com/3d-models/bench-seat-3d-model-1407057")
 
 "day-and-night" (<a href="https://www.flaticon.com/free-icons/day-and-night" title="day and night icons">Day and night icons created by Freepik - Flaticon</a>)
+
+"book-euclidean-vector-icon-purple-book-icon-efa79395e1a9ee87422a39c3f0f8cb37" (https://www.hiclipart.com/free-transparent-background-png-clipart-iahix)
