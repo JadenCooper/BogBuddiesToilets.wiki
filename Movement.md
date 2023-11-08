@@ -7,19 +7,25 @@ The click/tap movement is using the Movement Arrows located in the scene. If the
 ## Free Movement
 The Free movement is used with 2 Joysticks on screen in mobile mode. These are in the canvas under Joysticks parent. Mobile option must be selected in the Player Controller script.
 
-##Code Editor Vs Live Code
+## Code Editor Vs Live Code
 
 If we are in the unity editor, it will always return PC. Therefore there is now code for the unity editor vs the live version. both pieces of code are the same, except 1 is checking the unityeditor and one is checking the system its on. 
 
 Here is what it looks like in the code:
+
 ![image](https://github.com/JadenCooper/BogBuddiesToilets/assets/78123942/722cdd14-a231-4fe1-bf82-4665684c72f8)
 
 There is currently 3 instances of this...
 1. MouseLook.cs script
+
 ![image](https://github.com/JadenCooper/BogBuddiesToilets/assets/78123942/69a455bd-15c8-4353-90c1-d72ae90f73d9)
+
 2. MouseLook.cs script
+
 ![image](https://github.com/JadenCooper/BogBuddiesToilets/assets/78123942/8ef46418-87c9-4ff8-b001-f4c4c78cb7f5)
+
 3. PlayerController.cs script
+
 ![image](https://github.com/JadenCooper/BogBuddiesToilets/assets/78123942/32fbf32e-b7d6-4ce8-a552-b7301e28c0d4)
 
 ## Other Notes
